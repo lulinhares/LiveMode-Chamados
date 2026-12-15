@@ -1,6 +1,6 @@
-# LiveMode Chamados
+# Triagem Inteligente de Chamados
 
-> **Protótipo de sistema de triagem e gestão de chamados internos** — desenvolvido como case técnico para processo seletivo na LiveMode.
+> **Protótipo de sistema de triagem e gestão de chamados internos**
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.68+-red.svg)
@@ -9,8 +9,6 @@
 ![License](https://img.shields.io/badge/License-MIT-lightgrey.svg)
 
 ---
-
-## 📸 Demo
 
 > **Login demo:** `admin` / `admin`
 
