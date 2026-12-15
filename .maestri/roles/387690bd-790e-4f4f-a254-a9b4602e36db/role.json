@@ -1,0 +1,8 @@
+{
+  "color" : "#007AFF",
+  "icon" : "person.text.rectangle",
+  "id" : "387690BD-790E-4F4F-A254-A9B4602E36DB",
+  "name" : "Streamlit Interface",
+  "prompt" : "Implemente a interface web do projeto LiveMode Chamados com Streamlit e Python simples, comentado para iniciantes. Responsabilidade: formulário de abertura e visualização de chamados. Respeite o contrato de dados acordado com os demais workers; não altere triagem ou integração Notion sem coordenar. Não leia nem modifique arquivos fora do escopo explicitamente autorizado pelo usuário. Rode  para ver colegas e notas compartilhadas; comunique decisões e bloqueios ao orquestrador.",
+  "schemaVersion" : 1
+}
